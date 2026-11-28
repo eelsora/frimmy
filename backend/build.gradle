@@ -1,6 +1,6 @@
 plugins {
     id 'java'
-    id 'org.springframework.boot' version '3.4.5'
+    id 'org.springframework.boot' version '4.0.0'
     id 'io.spring.dependency-management' version '1.1.7'
 }
 
@@ -20,13 +20,13 @@ repositories {
 
 dependencyManagement {
     imports {
-        mavenBom "org.springframework.ai:spring-ai-bom:1.1.6"
+        mavenBom "org.springframework.ai:spring-ai-bom:2.1.0"
     }
 }
 
 dependencies {
     // REST API 엔드포인트 제공 (IngredientController, RecipeController)
-    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-webmvc'
 
     // 재료 데이터 영속화 (Ingredient 엔티티 → PostgreSQL)
     implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
@@ -42,13 +42,13 @@ dependencies {
     implementation 'org.springframework.ai:spring-ai-starter-model-openai'
 
     // LangGraph4j 코어 — 에이전트 상태 그래프 정의 (노드, 엣지, 상태 관리)
-    implementation 'org.bsc.langgraph4j:langgraph4j-core:1.8.16'
+    implementation 'org.bsc.langgraph4j:langgraph4j-core:2.0.0-beta1'
 
     // LangGraph4j Spring AI 통합 — Spring AI ChatClient를 LangGraph4j 노드에서 사용
-    implementation 'org.bsc.langgraph4j:langgraph4j-spring-ai:1.8.16'
+    implementation 'org.bsc.langgraph4j:langgraph4j-spring-ai:2.0.0-beta1'
 
     // Swagger UI (API 문서 자동 생성)
-    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:2.8.6'
+    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1'
 
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'

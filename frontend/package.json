@@ -3,8 +3,10 @@
   "main": "expo-router/entry",
   "version": "1.0.0",
   "dependencies": {
+    "@expo-google-fonts/black-han-sans": "^0.4.1",
     "@expo-google-fonts/gaegu": "^0.4.1",
     "@expo-google-fonts/jua": "^0.4.1",
+    "@expo-google-fonts/noto-sans": "^0.4.2",
     "@expo/ui": "~56.0.15",
     "expo": "~56.0.8",
     "expo-constants": "~56.0.16",

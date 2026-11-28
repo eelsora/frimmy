@@ -32,11 +32,10 @@ export const colors = {
 export const radii = { pill: 999, xl: 28, lg: 20, md: 14 } as const;
 
 // Font family keys (loaded in app/_layout via expo-google-fonts).
-// Body uses the system font (handles Korean); display uses Jua.
 export const fonts = {
-  display: "Jua_400Regular",
-  hand: "Gaegu_400Regular",
-  handBold: "Gaegu_700Regular",
+  display: "BlackHanSans_400Regular",
+  body: undefined,       // 시스템 폰트 사용 (한국 기기: Noto Sans)
+  bodyBold: undefined,
 } as const;
 
 // Soft card / chip shadows (cross-platform boxShadow, supported in RN 0.76+).
@@ -51,7 +50,7 @@ export function popShadow(color: string, height = 8): ViewStyle {
   return { boxShadow: `0px ${height}px 0px ${color}` };
 }
 
-/** Display (Jua) text helper. */
+/** Display (Black Han Sans) text helper. */
 export function display(size: number, color: string = colors.ink): TextStyle {
   return { fontFamily: fonts.display, fontSize: size, color, letterSpacing: -0.4 };
 }
